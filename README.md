@@ -44,12 +44,6 @@ python -m mypy src/my_package
 
 Replace `src/my_package` with the actual import package or configure mypy's `files`. Install the project's existing test dependencies and run its usual test command. The tooling preset is optional.
 
-## Migration from the uploaded setup
-
-The original `CLAUDE.md` required every code change to pass through `/orchestrate`. The new rules allow direct implementation, use scoped checks, and retain the original emphasis on honest errors, verified outcomes, and removing unused code.
-
-The [original archive](legacy/claude-code-main.zip) contains the 29 specialist agents, the `orchestrate`, `debt`, and `handoff` skills, and the four JavaScript workflows, with their original instructions and paths. It is included for selective migration or rollback. The active setup has no dependency on these workflows.
-
 ## References
 
 [Claude Code skills](https://code.claude.com/docs/en/skills) · [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html) · [Kent Beck on separating structural and behavioral changes](https://www.oreilly.com/library/view/tidy-first/9781098151232/ch16.html) · [Ruff configuration](https://docs.astral.sh/ruff/configuration/) · [Running mypy](https://mypy.readthedocs.io/en/stable/running_mypy.html)
